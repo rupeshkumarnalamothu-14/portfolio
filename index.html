@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rupesh Kumar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+position:fixed;
+width:100%;
+}
+
+nav h2{
+color:#00e5ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{
+color:#00e5ff;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:url("https://images.unsplash.com/photo-1518770660439-4636190af475") center/cover;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#00e5ff;
+}
+
+.hero p{
+margin-top:15px;
+font-size:18px;
+}
+
+/* BUTTONS */
+
+.btn{
+margin-top:25px;
+padding:12px 28px;
+border:none;
+background:#00e5ff;
+color:black;
+font-weight:bold;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+transform:scale(1.1);
+}
+
+/* SECTION */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+.section-title{
+font-size:35px;
+margin-bottom:40px;
+color:#00e5ff;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill-card{
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+background:#00e5ff;
+color:black;
+}
+
+/* CONTACT */
+
+.contact-box{
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:15px;
+max-width:500px;
+margin:auto;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<h2>Rupesh</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div>
+<h1>Hello I'm <span>Rupesh Kumar</span></h1>
+
+<p>B.Tech 2nd Year | ECE Student | Full Stack Developer Learner</p>
+
+<button class="btn" onclick="scrollToSection()">View My Skills</button>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+I am Rupesh Kumar currently studying B.Tech 2nd Year in the ECE Department.
+I am learning Full Stack Web Development and I am passionate about building
+modern websites and learning new technologies. I enjoy coding, solving
+problems and improving my communication and development skills.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">My Skills</h2>
+
+<div class="skills">
+
+<div class="skill-card">HTML</div>
+<div class="skill-card">CSS</div>
+<div class="skill-card">JavaScript</div>
+<div class="skill-card">C Programming</div>
+<div class="skill-card">Python</div>
+<div class="skill-card">Communication Skills</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact-box">
+
+<p><b>Name:</b> Rupesh Kumar</p>
+
+<p><b>Email:</b> nallamothurupeshkumar</p>
+
+<p><b>Mobile:</b> 9440902877</p>
+
+<br>
+
+<button class="btn">send message</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Rupesh Kumar | Portfolio</p>
+
+</footer>
+
+<script>
+
+function scrollToSection(){
+document.getElementById("skills").scrollIntoView({
+behavior:"smooth"
+});
+}
+
+</script>
+
+</body>
+</html>
